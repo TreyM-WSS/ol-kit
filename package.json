@@ -126,7 +126,7 @@
     "jest-puppeteer": "~4.4.0",
     "jest-styled-components": "~7.0.2",
     "jsdoc": "3.6.3",
-    "ol": "4.6.5",
+    "ol": "5.0.0",
     "parcel": "2.0.0-alpha.3.2",
     "puppeteer": "^4.0.1",
     "react": "~16.11.0",
@@ -140,7 +140,7 @@
     "webpack-dev-server": "~3.11.0"
   },
   "peerDependencies": {
-    "ol": "4.6.5",
+    "ol": "5.0.0",
     "react": ">=16.8.0",
     "react-dom": ">=16.8.0",
     "styled-components": ">=5.0.0",
